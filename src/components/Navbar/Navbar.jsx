@@ -12,7 +12,7 @@ const Navbar = () => {
     })
   }, [])
   
-  //for mobile screen 
+  //for mobile screen
   const [mobileMenu, setMobileMenu] = useState(false)
   const toggleMenu = () => {
     mobileMenu ? setMobileMenu(false) : setMobileMenu(true);
