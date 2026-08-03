@@ -49,7 +49,7 @@ src/
 ### Clone the repository
 
 ```bash
-git clone https://github.com/shameer125/study-landing-page.git
+git clone https://github.com/shameercodes/study-landing-page.git
 ```
 
 ### Navigate to the project
